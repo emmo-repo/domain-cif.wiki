@@ -12,5 +12,5 @@ Welcome to the domain-crystallography wiki!
 
 ### Useful litterature
 
-* International tables for Crystallography Volume G dedicated to crystallographic ontologies and syntax it.iucr.org/g
+* International tables for Crystallography Volume G dedicated to crystallographic ontologies and syntax [it.iucr.org/g](https://it.iucr.org/g).
 * Fundamentals of Crystallography edited by C. Giacovazzo.
