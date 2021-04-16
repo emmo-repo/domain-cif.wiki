@@ -24,6 +24,8 @@ Emanuele: The CIF ontology as developed here is maybe not completely compatible 
 The taxonomy *should be*, for sure, but the collected logic is possibly not.
 I.e., **we should decide to make it an expression of a more comprehensive logical system (EMMO)**.
 
+### What's next
+
 Going forward, we will be splitting up the task group in two overall groups:
 
 1. Finalize the CIF dictionary, tweaking the schema, publish it
