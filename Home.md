@@ -19,6 +19,7 @@ Miro with DDL meta-ontology work (by Emanuele): [miro.com/app/board/o9J_lKmAYsI=
 ### Useful links
 
 * Reading modern CIF dictionaries: https://www.iucr.org/resources/cif/ddl/ddlm
+* Development repository for DDLm and cif_core: https://github.com/COMCIFS/cif_core
 
 ### Useful litterature
 
