@@ -10,7 +10,7 @@ Saulius presented his thoughts of crystallography through a diagram: https://app
 
 The essence here is that for crystallography, we are not so interested in the contents of the atom, but more the chemical description of the atoms.
 
-From Saulius: https://protege.stanford.edu/publications/ontology_development/ontology101.pdf
+From Saulius: https://protege.stanford.edu/publications/ontology_development/ontology101.pdf  
 For fun (from Rickard): https://www.youtube.com/watch?v=Y1HVTNxwt7w
 
 ### Defining a crystal
