@@ -32,7 +32,8 @@ The main point of contention is the understanding of *Category*, and whether it 
 In essence, Emanuele argues for the first point, since what we are trying to do is ontologize the structure and definition layout of CIF, where *Category* is not only a label for a set, but represents a set of sets, adding an extra ontological dimension that we cannot define within the current scope.
 Rickard argued for the latter, that *Category* is merely a label to represent the different CIF categories laid out in the dictionaries.
 Each of these CIF categories, e.g., `SPACE_GROUP_SYMOP`, contains each of that category's fields, e.g., `_space_group_symop.id`.
-As a reference, Rickard mentioned the documentation page: https://www.iucr.org/__data/iucr/cifdic_html/1/cif_ms.dic/Cspace_group_symop.html
-Where it is stated "The SPACE_GROUP_SYMOP category that introduced [...]", and asked Emanuele whether he would then agree that `SPACE_GROUP_SYMOP isA Category`, but Emanuele argued that this is a colloquialism and does not support the semantic notion that `SPACE_GROUP_SYMOP isA Category`, but merely that `SPACE_GROUP_SYMOP isA Categorized` (or something similar).
+
+As a reference, Rickard mentioned the documentation page: https://www.iucr.org/__data/iucr/cifdic_html/1/cif_ms.dic/Cspace_group_symop.html,
+where it is stated "The SPACE_GROUP_SYMOP category that introduced [...]", and asked Emanuele whether he would then agree that `SPACE_GROUP_SYMOP isA Category`, but Emanuele argued that this is a colloquialism and does not support the semantic notion that `SPACE_GROUP_SYMOP isA Category`, but merely that `SPACE_GROUP_SYMOP isA Categorized` (or something similar).
 
 Since we were missing the CIF experts to shed more light on the IUCr definition and the referenced description, the discussion ended here and will be taken up again at a later point.
