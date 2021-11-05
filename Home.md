@@ -2,11 +2,10 @@ Welcome to the CIF-ontology wiki!
 
 ### Meeting notes
 
-* [22.10.2021]  <!-- (Meeting-Notes-18.06.2021) -->
-* [02.07.2021]  <!-- (Meeting-Notes-18.06.2021) -->
-* [27.08.2021]  <!-- (Meeting-Notes-18.06.2021) -->
-* [13.08.2021]  <!-- (Meeting-Notes-18.06.2021) -->
-* [02.07.2021]  <!-- (Meeting-Notes-18.06.2021) -->
+* [22.10.2021](Meeting-Notes-22.10.2021)
+* [27.08.2021](Meeting-Notes-27.08.2021)
+* [13.08.2021](Meeting-Notes-13.08.2021)
+* [02.07.2021](Meeting-Notes-02.07.2021)
 * [18.06.2021](Meeting-Notes-18.06.2021)
 * [21.05.2021](Meeting-Notes-21.05.2021)
 * [05.05.2021](Meeting-Notes-05.05.2021)
