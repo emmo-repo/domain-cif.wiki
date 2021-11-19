@@ -2,7 +2,7 @@ Welcome to the CIF-ontology wiki!
 
 ### Meeting notes
 
-* 19.11.2021
+* [19.11.2021 (on HackMD)](https://hackmd.io/@emmc-crystallography/HJ010gB_K)
 * [05.11.2021](Meeting-Notes-05.11.2021)
 * [22.10.2021](Meeting-Notes-22.10.2021)
 * [27.08.2021](Meeting-Notes-27.08.2021)
