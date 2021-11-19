@@ -2,6 +2,8 @@ Welcome to the CIF-ontology wiki!
 
 ### Meeting notes
 
+* 19.11.2021
+* [05.11.2021](Meeting-Notes-05.11.2021)
 * [22.10.2021](Meeting-Notes-22.10.2021)
 * [27.08.2021](Meeting-Notes-27.08.2021)
 * [13.08.2021](Meeting-Notes-13.08.2021)
